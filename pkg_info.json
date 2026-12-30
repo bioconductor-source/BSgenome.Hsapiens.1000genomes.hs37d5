@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Hsapiens.1000genomes.hs37d5_0.99.1.tar.gz",
+  "maintainer": "Julian Gehring <jg-bioc@gmx.com>",
+  "package": "BSgenome.Hsapiens.1000genomes.hs37d5",
+  "source_ver": "src/contrib/BSgenome.Hsapiens.1000genomes.hs37d5_0.99.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Hsapiens.1000genomes.hs37d5_0.99.1.tar.gz",
+  "version": "0.99.1"
+}
